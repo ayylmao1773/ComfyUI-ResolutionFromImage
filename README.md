@@ -9,8 +9,8 @@ Copy the `ComfyUI-ResolutionFromImage` folder into `ComfyUI/custom_nodes/` and r
 ## Use
 
 1. Connect the image you want to edit or use in the swap to the `image` input.
-2. Set **Megapixels** to your target pixel count in millions.
-3. Set **Multiple of** to the divisor your workflow needs, such as `32`.
+2. Click the **Megapixels** value and type your target pixel count in millions.
+3. Click the **Multiple of** value and type the divisor your workflow needs, such as `32`.
 4. Connect `width` and `height` to the downstream node's dimension inputs.
 
 The calculation scales both dimensions by the same factor, then rounds each to the nearest positive multiple. The resulting pixel count and aspect ratio can shift slightly after rounding. A 1920 × 1080 input at 1 MP with a multiple of 32 produces 1344 × 736.
